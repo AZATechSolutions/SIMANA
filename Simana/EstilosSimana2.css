@@ -1,0 +1,164 @@
+/*Estilo Fondo Simana*/
+.card-Simana{
+  
+  width: 1200px; /* Puedes ajustar el ancho del contenedor  */
+  max-width: 1000px;  /* Para que no se desborde en pantallas grandes */
+  margin: 20px auto; /*centra la imagen*/
+  border-radius: 30px;/*Esquinas Bordeadas*/
+  overflow: hidden; /* Esto hace que la imagen respete los bordes redondeados */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;/*Tipo de letra*/
+  background-color: #89e589af;/*color de fondo*/
+  
+}
+/*Diseño de la imagen*/
+.card-imagen{
+    
+  overflow:hidden;
+
+  /* EFECTO BANDERA ARRIBA */
+  border-top-left-radius:25% 10%;
+  border-top-right-radius:25% 10%;
+
+  /* EFECTO BANDERA ABAJO */
+  border-bottom-left-radius:25% 10%;
+  border-bottom-right-radius:25% 10%;
+  
+}
+.card-imagen img{
+
+  width:100%; /*Ancho del contenedor*/
+
+  height:auto; /*Mantiene la proporcion original*/
+
+  max-height:500px; /*Altura de la imagen */
+
+  object-fit:cover;/*recortar la imagen */
+
+  display:block; /*elimina los espacios vacios */
+
+}
+/*contenedor de las cajas e iconos*/
+.contenedor{
+  
+  display:flex; /*pone las cajas una alado de otra*/
+
+  margin-top:-30px; /*sube el contenedor arriba */
+
+  background:white;/*fondo del color blanco*/
+
+  border-radius:20px;/*bordea el radio*/
+
+  overflow:hidden;/*mantiene todo en el borde*/
+
+  box-shadow:0 4px 10px rgba(0,0,0,0.1); /*sombra del borde */
+
+}
+
+.icono{
+  font-size:50px;
+  background:linear-gradient(
+  
+  to bottom,
+  #f11919,
+  #8b1f1f);
+
+  background-clip:text;
+
+  -webkit-background-clip:text;
+
+  color:transparent;
+
+  -webkit-text-fill-color:transparent;
+
+  transition:
+  transform 0.6s,
+  color 0.4s;
+}
+.caja{
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:15px;
+
+  background:white;
+
+  padding:20px;
+
+  perspective:1000px;
+
+  position:relative;
+
+}
+
+/*Quita el color azul del link*/
+.LinkCaja{
+  text-decoration:none;
+  color:inherit;
+}
+/* EL ICONO GIRA */
+
+.caja:hover .icono{
+
+  transform:rotateY(360deg);
+
+  background:linear-gradient(
+  
+  to bottom,
+  #0aca14cb,
+  #009245,
+  #006837 
+  );
+
+  background-clip:text;
+
+  -webkit-background-clip:text;
+
+  color:transparent;
+
+  -webkit-text-fill-color:transparent;
+
+}
+/* LINEA SEPARADORA */
+.caja::after{
+
+  content:"";
+
+  position:absolute;
+
+  right:0;
+
+  top:40px;
+
+  width:4px;
+
+  height:50%;
+
+  background:#e5e5e5;
+
+}
+.caja:last-child::after{
+
+  display:none;
+
+}
+.TituloCajas{
+
+  font-family: Arial, sans-serif; /* Tipo de letra */
+
+  text-align:center;
+
+}
+.TituloCajas h2{
+
+  font-size:20px;
+  
+  text-decoration:underline;
+
+}

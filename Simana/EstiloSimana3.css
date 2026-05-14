@@ -1,0 +1,65 @@
+/*Estilo para el contenido de las cajas*/
+.ContenedorDocumentos{
+
+    width:80%;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+}
+/*Titulo de la pagina*/
+.TituloPagina{
+
+    margin:0;
+
+    font-size:35px;
+
+    color:#166534;
+
+    font-family: Arial, sans-serif; /* Tipo de letra */
+
+}
+.Documento{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-top:25px;
+
+    font-family: Arial, sans-serif; /* Tipo de letra */
+
+}
+.IconoDocumento{
+
+    font-size:40px;
+
+    color:#2563eb;
+
+}
+.LinkDocumento{
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    color:#166534;
+
+    font-weight:600;
+
+    transition:0.3s;
+
+}

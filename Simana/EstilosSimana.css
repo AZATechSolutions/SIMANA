@@ -1,0 +1,199 @@
+/*Estilos para la página Simana*/
+body{
+    margin:0;
+    padding:0;
+}
+/*Estilo del encabezado*/
+.Encabezado{
+    display:flex;
+    align-items:center;
+
+    padding-top:25px;
+    padding-left:10px;
+
+    gap:18px;
+}
+/*Estilo para el logo*/
+.logoSimana{
+   width: 120px;
+   height:auto;
+
+   margin-top:-2px;
+}
+/*Link Titulo*/
+.LinkInicio{
+    text-decoration:none;
+    color:inherit;
+}
+/*Estilo texto*/
+.ContenedorTexto{
+    display:flex;
+    flex-direction:column;
+}
+/*Estilo para el titulo*/
+.titulo{
+    font-family: "Montserrat", sans-serif;/*tipo de letra*/
+
+    font-size:42px;/*Tamaño del texto*/
+
+    font-weight:730;/*Grosor del texto (700=negrita)*/
+
+    margin:0;/*elimina espacios externos automaticos*/
+
+    line-height:1;/*controla el espacio vertical entre lineas */
+
+    letter-spacing:0.5px;/*Espacio de letras*/
+
+    position: relative;
+    
+    top: -5px; /*Hacia arriba*/
+
+    left: 15px;/*Desplaza a la derecha*/
+
+}
+.titulo:hover{
+    color:#006837; /* Verde al pasar el mouse  por el titulo*/
+}
+/*Estilo Subtitulo*/
+.Subtitulo{
+    font-family: Arial, sans-serif; /* Tipo de letra */
+
+    font-size:15px; /* Tamaño del subtítulo */
+
+    letter-spacing:0.5px; /* Espacio entre letras */
+
+    margin-top:4px; /* Espacio superior */
+
+    margin-bottom:0; /* Elimina espacio inferior */
+
+    line-height:1.2; /* Espacio vertical entre líneas */
+
+    position: relative;
+    
+    top: -5px; /*Hacia arriba*/
+ 
+    left: 15px;/*Desplaza a la derecha*/
+}
+/*Pie de página*/
+.Footer{
+    
+    /*Color del pie de pagina*/
+    background: linear-gradient(
+    135deg, 
+    #006837 0%, 
+    #009245 50%,
+    #0aca14cb 150%
+    
+    );
+    
+    padding:50px ;
+}
+.Footer-Contenido{
+    
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:50px;
+
+    align-items: flex-start;
+
+    flex-wrap:wrap;
+}
+.Footer-Columna{
+
+    min-width:200px;
+}
+/*Titulos de redes y contactos*/
+.TituloRedes_Contactos{
+
+    font-family: "Montserrat", sans-serif;/*tipo de letra*/
+
+    font-size:20px;/*Tamaño del texto */
+
+    margin-bottom:20px;
+    
+    color: white; /*Color de letra*/
+
+}
+.Redes{
+
+    display:flex; /* Organiza los iconos horizontalmente */
+
+    gap:20px; /* Espacio entre iconos */
+
+
+}
+.Redes a{
+
+    color:white; /* Color de los iconos */
+
+    font-size:24px; /* Tamaño */
+
+    transition:0.3s; /* Animación suave */
+}
+.Redes a:hover{
+
+    transform:scale(1.2); /* Agranda el icono */
+
+}
+
+/*Estilo de contactos*/
+.Contactos{
+
+    display:flex; /* Organiza los iconos horizontalmente */
+
+    flex-direction: column;/*Organiza en columnas*/
+
+    gap:20px; /* Espacio entre iconos */
+}
+.Contactos i{
+
+    color:white; /* Color de los iconos */
+
+    font-size:24px; /* Tamaño */
+
+    transition:0.3s; /* Animación suave */
+}
+.Contactos i:hover{
+
+   transform:translateX(-10px);/*Mueve el icono hacia la derecha*/
+
+}
+
+/*Estilo para el link*/
+.Contactos a{
+
+    color:white; /* Color de los iconos */
+
+    font-size:24px; /* Tamaño */
+
+    transition:0.3s; /* Animación suave */
+}
+.Contactos a:hover{
+
+   transform:translateX(-10px);/*Mueve el icono hacia la derecha*/
+
+}
+.Itemcontacto a{
+    
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/*Alinea todos los icono*/
+.Itemcontacto{
+    
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+/*Titulos Contactos*/
+.TituloContacto{
+    
+    margin:0;
+    font-size:18px;
+    font-family: "Montserrat", sans-serif;/*tipo de letra*/
+    color: white;
+}
